@@ -1,5 +1,3 @@
-# How to Deploy a New Stork Version
-
 ## Prepare
 1. Bump the version in package.json and Cargo.toml
 1. Commit the version bump to master and push
