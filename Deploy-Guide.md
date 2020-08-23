@@ -6,16 +6,17 @@
     * `python3 scripts/generate_stats.py`
 
 ## Build
-1. Run `$ yarn build:prod`
-1. Create a new draft Github release. Set the tag and the version name to be the new version number: `v0.7.0`.
+1. Check out the commit you want to build (usually the latest master, but sometimes not)
+1. Run `$ git tag -a vX.Y.Z -m "Release version X.Y.Z"`
+1. Run `$ git push origin vX.Y.Z`
+1. Run `$ yarn build:prod` to build the auxiliary artifacts
 
 ## Deploy
 1. Run `$ ./scripts/upload_federalist_exe.sh`
 1. Check that the demo on https://stork-search.net still works. If so:
-1. Push the draft Github release
 1. Push the new content to stork-site
 1. Generate a new brewfile based on the Github-generated tarball: 
     * `$ rm /usr/local/Homebrew/Library/Taps/homebrew/homebrew-core/Formula/stork.rb`
-    * `$ brew create https://github.com/jameslittle230/stork/archive/v0.6.0.tar.gz`
+    * `$ brew create https://github.com/jameslittle230/stork/archive/vX.Y.Z.tar.gz`
 1. Manually update the URL and SHA in the [Homebrew formula file](https://github.com/jameslittle230/homebrew-stork-tap/blob/master/Formula/stork.rb)
 1. run `$ cargo publish`
