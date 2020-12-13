@@ -10,6 +10,7 @@
 1. Check out the commit you want to build (usually the latest master, but sometimes not)
 1. Run `$ git tag -a vX.Y.Z -m "Release version X.Y.Z"`
 1. Run `$ git push origin vX.Y.Z`
+1. Wait for the release to be built
 
 ## Aftercare
 1. Check that the demo on https://stork-search.net still works. If so:
