@@ -21,4 +21,3 @@
     * `$ brew create https://github.com/jameslittle230/stork/archive/vX.Y.Z.tar.gz`
 1. Manually update the URL and SHA in the [Homebrew formula file](https://github.com/jameslittle230/homebrew-stork-tap/blob/master/Formula/stork.rb)
 1. run `$ cargo publish`
-1. Download the build artifacts from the release and upload them to S3
